@@ -37,14 +37,14 @@
 </p>
 
 # 📊 GitHub Stats:
-![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=jaideepkathiresan&theme=monokai-metallian&hide_border=true&short_numbers=true)
+![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=jaideepkathiresan&theme=github-dark-dimmed&hide_border=true&short_numbers=true)
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jaideepkathiresan&include_all_commits=true&disable_animations=true&theme=dark_github)
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=jaideepkathiresan&layout=compact&langs_count=11&disable_animations=true&theme=dark_github)
 
 ## 🏆 GitHub Trophies
-![GitHub Trophies](https://github-trophies.vercel.app/?username=jaideepkathiresan&row=1&theme=monokai)
+![GitHub Trophies](https://github-trophies.vercel.app/?username=jaideepkathiresan&row=1&theme=darkhub)
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
